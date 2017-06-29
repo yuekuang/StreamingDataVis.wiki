@@ -1,4 +1,7 @@
 Welcome to the StreamingDataVis wiki!
+## 06/28/2017
+* Maddy calculated the average time people use to go between sensors.
+* I seperate out all the information about how long did people staying for camping at different sites.
 
 ## 06/26/2017
 After reading the data and its description provided for the vast challenge, I noticed that the current data is definitely not enough for us to discover any pattern. 
