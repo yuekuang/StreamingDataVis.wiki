@@ -2,7 +2,7 @@ Welcome to the StreamingDataVis wiki!
 ## 06/29/2017
 * Jiyoung and I wrote the program to get coordinates and color of the map. Rather than using the original map, I decided to convert it into a graphics based on 2d array.
 We also get the coordinates of all the gates, so we can manage to make our animation.
-Generally, my idea is to set the coordinates of all the black parts as not non-traversable. And according to the information from sensors, we can create animations of cars moving from one sensor to anther(probably we will need recursion to make it go to correct directions. 
+Generally, my idea is to set the coordinates of all the black parts as not traversable. And according to the information from sensors, we can create animations of cars moving from one sensor to anther(probably we will need recursion to make it go to correct directions. 
 
 ## 06/28/2017
 * Maddy calculated the average time people use to go between sensors.
