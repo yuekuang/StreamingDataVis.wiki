@@ -1,4 +1,7 @@
 Welcome to the StreamingDataVis wiki!
+## 07/05/2017
+We discussed about what kind of data visualization we might want to make for this project. Maddy suggested that we can look at the overall pattern (aggregate attributes), but Jordan though there is pattern that are not distinguishable if we only look at the average/sum of the data.
+
 ## 06/29/2017
 * Jiyoung and I wrote the program to get coordinates and color of the map. Rather than using the original map, I decided to convert it into a graphics based on 2d array.
 We also get the coordinates of all the gates, so we can manage to make our animation.
