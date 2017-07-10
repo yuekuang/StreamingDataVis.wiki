@@ -1,4 +1,8 @@
 Welcome to the StreamingDataVis wiki!
+## 07/10/2017
+* Wrote the code to combine each id with the path they take.
+* Wrote the code to calculate the total time each id has stayed in the park. 
+
 ## 07/05/2017
 We discussed about what kind of data visualization we might want to make for this project. Maddy suggested that we can look at the overall pattern (aggregate attributes), but Jordan though there is pattern that are not distinguishable if we only look at the average/sum of the data.
 
